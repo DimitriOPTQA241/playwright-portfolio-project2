@@ -37,13 +37,3 @@ data/           → fichier bookDetails.xlsx généré à l'exécution
 ```
 
 ---
-
-## Ce que j'ai appris
-
-- Page Object Model avec héritage (`extends`, `super`)
-- Récupérer une liste d'éléments avec `locator.all()` et `for...of`
-- Trouver le minimum dans un tableau avec `reduce()`
-- Convertir un prix texte en nombre avec `parseFloat()` et `replace()`
-- Lire un attribut HTML avec `getAttribute('class')`
-- Hooks Cucumber `Before` / `After` pour gérer le cycle de vie du navigateur
-- Export Excel avec `xlsx`
